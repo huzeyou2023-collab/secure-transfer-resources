@@ -1,0 +1,16 @@
+{
+  "fullUi": {
+    "version": "6.2.0.0",
+    "url": "https://raw.githubusercontent.com/huzeyou2023-collab/secure-transfer-resources/main/full-ui-v6.2.0.0.zip",
+    "sha256": "e7b6db05a273cab1aa520bab71a218bb7222fc0d1cfabd17452a65a42d4f597b",
+    "size": 4272988
+  },
+  "latest": {
+    "version": "6.2.0.0",
+    "notes": "v6.2.0.0：新增简易模式（Windows 原生风格界面，功能不变）与自动更新（启动检测 + 每 6 小时检测 + 手动检查）。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/901495846",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/901498326",
+    "installerSize": 96208130,
+    "portableSize": 95942228
+  }
+}
