@@ -2,13 +2,13 @@
   "fullUi": {
     "version": "6.2.0.4",
     "url": "https://raw.githubusercontent.com/huzeyou2023-collab/secure-transfer-resources/main/full-ui-v6.2.0.4.zip",
-    "sha256": "cfd09527739b609533b99a46c099691abf0a514fce94ed0eebe4171fa8cc8d9e",
-    "size": 4278896
+    "sha256": "0f6395ca8cb05a06d01e905dc7304ced39db5636e78cd688155dff0f31e946b5",
+    "size": 4278276
   },
   "latest": {
     "version": "6.2.0.4",
-    "notes": "v6.2.0.4：修复多条语音/多文件发送顺序；录音按钮样式与三按钮尺寸统一；更新保留界面模式、首次安装选择模式；空输入发送按钮灰字灰底；传输浮标自动消失；放大缩小箭头统一；新增检查并修复程序代码；头像预览与转 PNG；图片/视频/音频预览；重绘图标与安装器头图。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904748018",
-    "installerSize": 96952994
+    "notes": "v6.2.0.4：修复多条语音/多文件发送顺序；录音按钮样式与三按钮尺寸统一；更新保留界面模式、首次安装选择模式；空输入发送按钮灰字灰底；传输浮标自动消失；放大缩小箭头统一；新增检查并修复程序代码；头像预览与转 PNG；图片/视频/音频预览；应用、任务栏与安装器图标统一改为纸飞机。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904793668",
+    "installerSize": 96953015
   }
 }
