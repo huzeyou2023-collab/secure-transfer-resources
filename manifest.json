@@ -7,10 +7,8 @@
   },
   "latest": {
     "version": "6.2.0.3",
-    "notes": "v6.2.0.3：修复便携版切换界面模式后不重启；含 v6.2.0.2 修复（完整界面下载、系统字体、更新提示精简、GitHub 链接）。",
+    "notes": "v6.2.0.3：修复切换界面模式后程序不重启；含 v6.2.0.2 修复（完整界面下载、系统字体、更新提示精简、GitHub 链接）。",
     "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904241644",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904241642",
-    "installerSize": 96222723,
-    "portableSize": 95956812
+    "installerSize": 96222723
   }
 }
