@@ -1,16 +1,16 @@
 {
   "fullUi": {
-    "version": "6.2.0.1",
-    "url": "https://raw.githubusercontent.com/huzeyou2023-collab/secure-transfer-resources/main/full-ui-v6.2.0.1.zip",
-    "sha256": "79e01d1efda75425ad41e12af2d46712ce7f680bcea0d7a21c5291564fd00b19",
-    "size": 4272987
+    "version": "6.2.0.2",
+    "url": "https://raw.githubusercontent.com/huzeyou2023-collab/secure-transfer-resources/main/full-ui-v6.2.0.2.zip",
+    "sha256": "6962579c634f369ecc4062a56c4eb72c7a7a7bcf7c6da03a571ffb21049c214a",
+    "size": 4275884
   },
   "latest": {
-    "version": "6.2.0.1",
-    "notes": "v6.2.0.1：修复安装版自动更新无法提权（错误 740）导致的安装未执行问题；修复 SecureTransfer.exe 文件版本显示为 Electron 版本的问题。其余同 v6.2.0.0。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/903991221",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/903992472",
-    "installerSize": 96222094,
-    "portableSize": 95956261
+    "version": "6.2.0.2",
+    "notes": "v6.2.0.2：修复完整界面下载失败（中文路径复制）；简易模式字体改为系统字体；更新提示精简；关于页 GitHub 链接。其余同 v6.2.0.1。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904161098",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/904161097",
+    "installerSize": 96222624,
+    "portableSize": 95956729
   }
 }
