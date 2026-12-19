@@ -1,14 +1,14 @@
 {
   "fullUi": {
-    "version": "6.2.0.5",
-    "url": "https://raw.githubusercontent.com/huzeyou2023-collab/secure-transfer-resources/main/full-ui-v6.2.0.5.zip",
-    "sha256": "694e080430e276a63d4a0e0387413d79fb63d0d96daeeed7cd1e18eba7c9c2b4",
-    "size": 4328631
+    "version": "6.3.0.0",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.0.0/full-ui-v6.3.0.0.zip",
+    "sha256": "d9a2d2cf02a80e9300dfbcf4df5bb066c821a1f4ea699f474f9094511b24d42c",
+    "size": 4331970
   },
   "latest": {
-    "version": "6.2.0.5",
-    "notes": "v6.2.0.5：清理冗余文案；纸飞机图标与显示异常修复；头像转 PNG 与完整预览；聊天图片/视频/音频预览（视频首帧封面、音频播放框、VLC 兜底）；红绿灯箭头微调；输入框两行收起、顶部握条拖拽吸附与 Liquid Glass；通知优先级默认高；检查更新弹窗层级修复；单实例启动；检查并修复程序代码改为同版本覆盖安装。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/905072996",
-    "installerSize": 97004836
+    "version": "6.3.0.0",
+    "notes": "v6.3.0.0：头像大图遮罩关闭、默认头像进入设置与选择裁剪；维护和更新下载可取消并清理临时文件；简易模式深浅色及动态图标；Windows/macOS 整体主题，Windows 使用系统原生材质；图标底色变浅并跟随主题色。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/905590168",
+    "installerSize": 96926114
   }
 }
