@@ -5,6 +5,42 @@
     "sha256": "94102c4c6eac854e11ae5ac79e28f9ab10bfdaf4cbad0dbb876bd961f45573ac",
     "size": 4329930,
     "versions": {
+      "6.2.0.0": {
+        "version": "6.2.0.0",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.0/full-ui-v6.2.0.0.zip",
+        "sha256": "e7b6db05a273cab1aa520bab71a218bb7222fc0d1cfabd17452a65a42d4f597b",
+        "size": 4272988
+      },
+      "6.2.0.1": {
+        "version": "6.2.0.1",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.1/full-ui-v6.2.0.1.zip",
+        "sha256": "79e01d1efda75425ad41e12af2d46712ce7f680bcea0d7a21c5291564fd00b19",
+        "size": 4272987
+      },
+      "6.2.0.2": {
+        "version": "6.2.0.2",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.2/full-ui-v6.2.0.2.zip",
+        "sha256": "80209f903b3acfae85d91d7645351be2741235fc0724b443f397919b1bbd104a",
+        "size": 4272969
+      },
+      "6.2.0.3": {
+        "version": "6.2.0.3",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.3/full-ui-v6.2.0.3.zip",
+        "sha256": "0c3be3abeebd30be6d4d230e5480b80b8fbed28113b2b928ecab35a19af5eaae",
+        "size": 4272960
+      },
+      "6.2.0.4": {
+        "version": "6.2.0.4",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.4/full-ui-v6.2.0.4.zip",
+        "sha256": "0f6395ca8cb05a06d01e905dc7304ced39db5636e78cd688155dff0f31e946b5",
+        "size": 4278276
+      },
+      "6.2.0.5": {
+        "version": "6.2.0.5",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.2.0.5/full-ui-v6.2.0.5.zip",
+        "sha256": "694e080430e276a63d4a0e0387413d79fb63d0d96daeeed7cd1e18eba7c9c2b4",
+        "size": 4328631
+      },
       "6.3.0.0": {
         "version": "6.3.0.0",
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.0.0/full-ui-v6.3.0.0.zip",
