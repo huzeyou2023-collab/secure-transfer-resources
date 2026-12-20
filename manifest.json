@@ -70,17 +70,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.3/full-ui-6.3.1.3.zip",
         "sha256": "f110f243340757b7061c8d68f0a6ba355aee0cf22c60a6870c177e3eb3e35318",
         "size": 4332253
+      },
+      "6.3.1.4": {
+        "version": "6.3.1.4",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.4/full-ui-v6.3.1.4.zip",
+        "sha256": "dcec18b09e813b97b68b433150f61f520c1595f96fa15dc3c3c0a8b3334f56aa",
+        "size": 4336699
       }
     }
   },
   "latest": {
-    "version": "6.3.1.3",
-    "notes": "v6.3.1.3：简易模式托盘、任务栏、窗口图标和应用内品牌图统一为黑白反转体系；保留 v6.3.1.2 的下载取消、缓存清理、默认启动项和界面修正。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910341004",
-    "installerSize": 97063933,
-    "installerSha256": "fb44d80ac480b4c325eee19de2d605923bed34fb3b16402167e9b4f80ba52117",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910342042",
-    "portableSize": 96624497,
-    "portableSha256": "bbebc813e232785d617bf4f5758cead3d5dc548dfec001cef496128d6756d346"
+    "version": "6.3.1.4",
+    "notes": "v6.3.1.4：统一运行时图标、修复用户级快捷方式图标同步，简易模式按钮圆角与颜色修正，程序维护迁移和新安装默认项保留。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910668948",
+    "installerSize": 97064699,
+    "installerSha256": "aa452f2063a6f0beb5a0ed884199a471278e953c17b066ba82436bc836542fc0",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910668947",
+    "portableSize": 96625290,
+    "portableSha256": "0f891a7fbc52e3628cdd6611a27513dcba2f903a6138c2befe46531f0aa2752e"
   }
 }
