@@ -58,17 +58,29 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.1/full-ui-v6.3.1.1.zip",
         "sha256": "e2aaf06f3f837ea5bf9ad796e62537bd602987f7f2e2c4f546107841c5ddce54",
         "size": 4335253
+      },
+      "6.3.1.2": {
+        "version": "6.3.1.2",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.2/full-ui-6.3.1.2.zip",
+        "sha256": "d231072e7345af689075a086447b0956d3070cd75cd4aa86f3d4b148acdbc6c7",
+        "size": 4332254
+      },
+      "6.3.1.3": {
+        "version": "6.3.1.3",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.3/full-ui-6.3.1.3.zip",
+        "sha256": "f110f243340757b7061c8d68f0a6ba355aee0cf22c60a6870c177e3eb3e35318",
+        "size": 4332253
       }
     }
   },
   "latest": {
-    "version": "6.3.1.1",
-    "notes": "v6.3.1.1：简易模式新增传输列表、模式菜单与完整界面缓存清理；外观支持跟随系统、自定义时间和日出日落；补齐头像、昵称、恢复确认、连接状态、滑块吸附与桌面快捷方式安装修复。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909155163",
-    "installerSize": 97054879,
-    "installerSha256": "3581c541565fe3ebfd76c83f667dc0f8167762d55fa7dcba475fb6f96ea67fe6",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909155154",
-    "portableSize": 96615527,
-    "portableSha256": "f9667b1a069331371b502df367fb0c8d4f6cb033d1b47c1937d40dff1fe719a2"
+    "version": "6.3.1.3",
+    "notes": "v6.3.1.3：简易模式托盘、任务栏、窗口图标和应用内品牌图统一为黑白反转体系；保留 v6.3.1.2 的下载取消、缓存清理、默认启动项和界面修正。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910341004",
+    "installerSize": 97063933,
+    "installerSha256": "fb44d80ac480b4c325eee19de2d605923bed34fb3b16402167e9b4f80ba52117",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910342042",
+    "portableSize": 96624497,
+    "portableSha256": "bbebc813e232785d617bf4f5758cead3d5dc548dfec001cef496128d6756d346"
   }
 }
