@@ -8,10 +8,10 @@
   "latest": {
     "version": "6.3.1.0",
     "notes": "v6.3.1.0：输入拖拽与透明度修复、头像事件隔离、聊天文件玻璃按钮、身份校验和断点续传增强；完成安装、覆盖、降级、卸载与真实数据恢复验证。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909026451",
     "installerSize": 96929051,
     "installerSha256": "9a0f0f59b38a05c31dfd3e18baedb6ac2ef555201b31c14445d6782b2be03efb",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909026447",
     "portableSize": 96489716,
     "portableSha256": "6751f947bb8735f5db2449e9be46af0f13c4374f1d5c5684035cf7e762d8806a"
   }
