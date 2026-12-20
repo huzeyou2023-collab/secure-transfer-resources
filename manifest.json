@@ -16,17 +16,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.0/full-ui-v6.3.1.0.zip",
         "sha256": "94102c4c6eac854e11ae5ac79e28f9ab10bfdaf4cbad0dbb876bd961f45573ac",
         "size": 4329930
+      },
+      "6.3.1.1": {
+        "version": "6.3.1.1",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.1/full-ui-v6.3.1.1.zip",
+        "sha256": "e2aaf06f3f837ea5bf9ad796e62537bd602987f7f2e2c4f546107841c5ddce54",
+        "size": 4335253
       }
     }
   },
   "latest": {
-    "version": "6.3.1.0",
-    "notes": "v6.3.1.0：输入拖拽与透明度修复、头像事件隔离、聊天文件玻璃按钮、身份校验和断点续传增强；完成安装、覆盖、降级、卸载与真实数据恢复验证。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909026451",
-    "installerSize": 96929051,
-    "installerSha256": "9a0f0f59b38a05c31dfd3e18baedb6ac2ef555201b31c14445d6782b2be03efb",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909026447",
-    "portableSize": 96489716,
-    "portableSha256": "6751f947bb8735f5db2449e9be46af0f13c4374f1d5c5684035cf7e762d8806a"
+    "version": "6.3.1.1",
+    "notes": "v6.3.1.1：简易模式新增传输列表、模式菜单与完整界面缓存清理；外观支持跟随系统、自定义时间和日出日落；补齐头像、昵称、恢复确认、连接状态、滑块吸附与桌面快捷方式安装修复。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909155163",
+    "installerSize": 97054879,
+    "installerSha256": "3581c541565fe3ebfd76c83f667dc0f8167762d55fa7dcba475fb6f96ea67fe6",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/909155154",
+    "portableSize": 96615527,
+    "portableSha256": "f9667b1a069331371b502df367fb0c8d4f6cb033d1b47c1937d40dff1fe719a2"
   }
 }
