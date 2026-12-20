@@ -3,7 +3,21 @@
     "version": "6.3.1.0",
     "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.0/full-ui-v6.3.1.0.zip",
     "sha256": "94102c4c6eac854e11ae5ac79e28f9ab10bfdaf4cbad0dbb876bd961f45573ac",
-    "size": 4329930
+    "size": 4329930,
+    "versions": {
+      "6.3.0.0": {
+        "version": "6.3.0.0",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.0.0/full-ui-v6.3.0.0.zip",
+        "sha256": "d9a2d2cf02a80e9300dfbcf4df5bb066c821a1f4ea699f474f9094511b24d42c",
+        "size": 4331970
+      },
+      "6.3.1.0": {
+        "version": "6.3.1.0",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.0/full-ui-v6.3.1.0.zip",
+        "sha256": "94102c4c6eac854e11ae5ac79e28f9ab10bfdaf4cbad0dbb876bd961f45573ac",
+        "size": 4329930
+      }
+    }
   },
   "latest": {
     "version": "6.3.1.0",
