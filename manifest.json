@@ -87,12 +87,12 @@
   },
   "latest": {
     "version": "6.3.1.5",
-    "notes": "v6.3.1.5：头像弹层深浅主题与可读性修复、时间主题自动定位与布局修正、设置圆角跟随、关于页 GitHub 地址、全模式图标统一、简易模式 8px 圆角与红绿灯回退。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915906217",
-    "installerSize": 97064738,
-    "installerSha256": "e46c2328dffa2c181505f5aab9efe4326c5c33b6e1c2472b0655d5ee3d2a1a2d",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915907552",
-    "portableSize": 96625275,
-    "portableSha256": "a4319323acaa86961d2c7b5e1c99e102f9e149c096f18f6975355ea62a6918f4"
+    "notes": "v6.3.1.5：头像弹层深浅主题与可读性修复、时间主题自动定位与布局修正、设置圆角跟随、关于页 GitHub 地址、全模式图标统一、简易模式 8px 圆角、红绿灯回退、完整界面下载超时放宽至 120 秒。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915994723",
+    "installerSize": 97064762,
+    "installerSha256": "d2ee28714563d954cf04ed6c373555113a267a54c0fbaee6916451a8608495f9",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915994712",
+    "portableSize": 96625298,
+    "portableSha256": "bb4e490a56a586989aeae54e5dc5ba01c6c250ca0107dc09b2c6341a4b50a59d"
   }
 }
