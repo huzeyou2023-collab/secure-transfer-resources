@@ -88,17 +88,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.6/full-ui-v6.3.1.6.zip",
         "sha256": "8634aa245695ef7aa709a121564450066653e57b6868a348c8ea9752bdde050d",
         "size": 4334605
+      },
+      "6.3.1.7": {
+        "version": "6.3.1.7",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.7/full-ui-v6.3.1.7.zip",
+        "sha256": "fc88bf812beb0f66a2f351ae42bb02a2f537d4b2ebb6cb066370b71856c990b8",
+        "size": 4334650
       }
     }
   },
   "latest": {
-    "version": "6.3.1.6",
-    "notes": "v6.3.1.6：左上角红绿灯恢复 v6.3.1.3 实现与样式；完整版个人资料页“保存昵称”按钮回到显示名称输入框右侧；空状态品牌图标适度提亮，标题改为“选择一个好友开始聊天”并删除灰色说明文字，完整版、简易模式与深浅色同步。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916170567",
-    "installerSize": 97064611,
-    "installerSha256": "6b972cf303031c1776c38381e5dd2abc8dafe41e2a3536dd351b97111c810619",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916170571",
-    "portableSize": 96625201,
-    "portableSha256": "d563dcaa651e1a22efb3d7fd551cdb8cadc9cf8408a42d6e1eec9bde8fcafdf"
+    "version": "6.3.1.7",
+    "notes": "v6.3.1.7：左上角红绿灯恢复 v6.0.0.0 至 v6.3.1.1 共用旧实现（14px 圆点、9px 间距与黑色符号）；空状态图标与标题间距增至 28px，图标上移标题下移；界面品牌图标与任务栏图标同源取色一致，完整版、简易模式与深浅色同步。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916270169",
+    "installerSize": 97064672,
+    "installerSha256": "cf5c051bd31dc3f990850af3dccff54198706495404169054d4136859fdbf733",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916270172",
+    "portableSize": 96625202,
+    "portableSha256": "124a307f1496e48371c23b45ea2910b6e1c5ccde4dd247e26555f45f78dae0a2"
   }
 }
