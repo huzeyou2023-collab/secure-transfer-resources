@@ -76,17 +76,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.4/full-ui-v6.3.1.4.zip",
         "sha256": "dcec18b09e813b97b68b433150f61f520c1595f96fa15dc3c3c0a8b3334f56aa",
         "size": 4336699
+      },
+      "6.3.1.5": {
+        "version": "6.3.1.5",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.5/full-ui-v6.3.1.5.zip",
+        "sha256": "ee2bca7a16d29e19affc9496527d6870dd8ca3806d093caff33c7385d383d387",
+        "size": 4335759
       }
     }
   },
   "latest": {
-    "version": "6.3.1.4",
-    "notes": "v6.3.1.4：统一运行时图标、修复用户级快捷方式图标同步，简易模式按钮圆角与颜色修正，程序维护迁移和新安装默认项保留。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910668948",
-    "installerSize": 97064699,
-    "installerSha256": "aa452f2063a6f0beb5a0ed884199a471278e953c17b066ba82436bc836542fc0",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/910668947",
-    "portableSize": 96625290,
-    "portableSha256": "0f891a7fbc52e3628cdd6611a27513dcba2f903a6138c2befe46531f0aa2752e"
+    "version": "6.3.1.5",
+    "notes": "v6.3.1.5：头像弹层深浅主题与可读性修复、时间主题自动定位与布局修正、设置圆角跟随、关于页 GitHub 地址、全模式图标统一、简易模式 8px 圆角与红绿灯回退。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915906217",
+    "installerSize": 97064738,
+    "installerSha256": "e46c2328dffa2c181505f5aab9efe4326c5c33b6e1c2472b0655d5ee3d2a1a2d",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/915907552",
+    "portableSize": 96625275,
+    "portableSha256": "a4319323acaa86961d2c7b5e1c99e102f9e149c096f18f6975355ea62a6918f4"
   }
 }
