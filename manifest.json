@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "6.3.1.0",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v6.3.1.0/full-ui-v6.3.1.0.zip",
-    "sha256": "94102c4c6eac854e11ae5ac79e28f9ab10bfdaf4cbad0dbb876bd961f45573ac",
-    "size": 4329930,
+    "version": "7.0.0.0",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.0.0.0/full-ui-v7.0.0.0.zip",
+    "sha256": "094bdad6d48dc424096c87be24fd644847ae640ff99fb0353031ec7601bf6e12",
+    "size": 4335025,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -94,17 +94,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-6.3.1.7/full-ui-v6.3.1.7.zip",
         "sha256": "fc88bf812beb0f66a2f351ae42bb02a2f537d4b2ebb6cb066370b71856c990b8",
         "size": 4334650
+      },
+      "7.0.0.0": {
+        "version": "7.0.0.0",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.0.0.0/full-ui-v7.0.0.0.zip",
+        "sha256": "094bdad6d48dc424096c87be24fd644847ae640ff99fb0353031ec7601bf6e12",
+        "size": 4335025
       }
     }
   },
   "latest": {
-    "version": "6.3.1.7",
-    "notes": "v6.3.1.7：左上角红绿灯恢复 v6.0.0.0 至 v6.3.1.1 共用旧实现（14px 圆点、9px 间距与黑色符号）；空状态图标与标题间距增至 28px，图标上移标题下移；界面品牌图标与任务栏图标同源取色一致，完整版、简易模式与深浅色同步。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916270169",
-    "installerSize": 97064672,
-    "installerSha256": "cf5c051bd31dc3f990850af3dccff54198706495404169054d4136859fdbf733",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/916270172",
-    "portableSize": 96625202,
-    "portableSha256": "124a307f1496e48371c23b45ea2910b6e1c5ccde4dd247e26555f45f78dae0a2"
+    "version": "7.0.0.0",
+    "notes": "v7.0.0.0：加密改为好友间双向共享连接密钥；首次启动不再要求个人密钥，设置页只保留加密强度；添加好友时可选填密钥，对方收到带密钥的申请须输入相同密钥才能连接，双方留空使用默认加密；完整版与简易模式同步更新。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/927761998",
+    "installerSize": 97065795,
+    "installerSha256": "c2ee109f0182ea6f31a29098703febe0290ada7772fbb012abdb7aff3d695e8",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/927762008",
+    "portableSize": 96626342,
+    "portableSha256": "a8378edad81c7edd005e24c88bc512f9a725622e2b9956d0eabc50bea4fe59f0"
   }
 }
