@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.0.0.0",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.0.0.0/full-ui-v7.0.0.0.zip",
-    "sha256": "094bdad6d48dc424096c87be24fd644847ae640ff99fb0353031ec7601bf6e12",
-    "size": 4335025,
+    "version": "7.1.0.0",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.0/full-ui-v7.1.0.0.zip",
+    "sha256": "b0cfe4e30aebf748b4be18c06f85619f6fe3f0a6e93a4745dff290d17a8904a0",
+    "size": 4345929,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -100,17 +100,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.0.0.0/full-ui-v7.0.0.0.zip",
         "sha256": "094bdad6d48dc424096c87be24fd644847ae640ff99fb0353031ec7601bf6e12",
         "size": 4335025
+      },
+      "7.1.0.0": {
+        "version": "7.1.0.0",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.0/full-ui-v7.1.0.0.zip",
+        "sha256": "b0cfe4e30aebf748b4be18c06f85619f6fe3f0a6e93a4745dff290d17a8904a0",
+        "size": 4345929
       }
     }
   },
   "latest": {
-    "version": "7.0.0.0",
-    "notes": "v7.0.0.0：加密改为好友间双向共享连接密钥；首次启动不再要求个人密钥，设置页只保留加密强度；添加好友时可选填密钥，对方收到带密钥的申请须输入相同密钥才能连接，双方留空使用默认加密；完整版与简易模式同步更新。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/927761998",
-    "installerSize": 97065795,
-    "installerSha256": "c2ee109f0182ea6f31a29098703febe0290ada7772fbb012abdb7aff3d695e8",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/927762008",
-    "portableSize": 96626342,
-    "portableSha256": "a8378edad81c7edd005e24c88bc512f9a725622e2b9956d0eabc50bea4fe59f0"
+    "version": "7.1.0.0",
+    "notes": "v7.1.0.0：修复完整版握条拖动；所有好友通用搜索/置顶/隐藏/备注与置顶分隔样式（完整版与简易模式同步，不设好友数量上限）；可选 AI 助手以好友形式进入列表（未接 API 默认不显示、不影响正常使用，删除需 5 秒确认并清除本机 API 配置）；支持自定义 API 与多模型预设、余额/Token 统计、思考过程、停止与补充打断、定时任务、批量整理文件、工具调用与后台自升级（暂停/继续/独立 AI 窗口聊天）；API Key 加密落盘绑定接口域名，安全核心代码禁止 AI 修改。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/928156585",
+    "installerSize": 97118171,
+    "installerSha256": "ea07178c22654147b88d90ece7edfde50ef5739aec5e0889982b9132ff11a7e7",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/928156591",
+    "portableSize": 96678797,
+    "portableSha256": "627eebfb69f33530adc8fbf9c002dffc8620b4189bf352f8fdaf93e6c9e04734"
   }
 }
