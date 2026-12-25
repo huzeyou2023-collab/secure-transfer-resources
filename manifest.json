@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.0",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.0/full-ui-v7.1.0.0.zip",
-    "sha256": "b0cfe4e30aebf748b4be18c06f85619f6fe3f0a6e93a4745dff290d17a8904a0",
-    "size": 4345929,
+    "version": "7.1.0.1",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.1/full-ui-v7.1.0.1.zip",
+    "sha256": "1efc1c3d931649604a4288b49b54d521c474520bf9c14cf9dfa904fcd4181304",
+    "size": 4352629,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -106,17 +106,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.0/full-ui-v7.1.0.0.zip",
         "sha256": "b0cfe4e30aebf748b4be18c06f85619f6fe3f0a6e93a4745dff290d17a8904a0",
         "size": 4345929
+      },
+      "7.1.0.1": {
+        "version": "7.1.0.1",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.1/full-ui-v7.1.0.1.zip",
+        "sha256": "1efc1c3d931649604a4288b49b54d521c474520bf9c14cf9dfa904fcd4181304",
+        "size": 4352629
       }
     }
   },
   "latest": {
-    "version": "7.1.0.0",
-    "notes": "v7.1.0.0：修复完整版握条拖动；所有好友通用搜索/置顶/隐藏/备注与置顶分隔样式（完整版与简易模式同步，不设好友数量上限）；可选 AI 助手以好友形式进入列表（未接 API 默认不显示、不影响正常使用，删除需 5 秒确认并清除本机 API 配置）；支持自定义 API 与多模型预设、余额/Token 统计、思考过程、停止与补充打断、定时任务、批量整理文件、工具调用与后台自升级（暂停/继续/独立 AI 窗口聊天）；API Key 加密落盘绑定接口域名，安全核心代码禁止 AI 修改。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/928156585",
-    "installerSize": 97118171,
-    "installerSha256": "ea07178c22654147b88d90ece7edfde50ef5739aec5e0889982b9132ff11a7e7",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/928156591",
-    "portableSize": 96678797,
-    "portableSha256": "627eebfb69f33530adc8fbf9c002dffc8620b4189bf352f8fdaf93e6c9e04734"
+    "version": "7.1.0.1",
+    "notes": "v7.1.0.1：测试连接/拉模型/查额度不再自动保存配置；API Key 密码圆点加眼睛切换；修改软件开关与工作目录自动定位（确认键等待5秒、取消与关闭键随时可用）；好友通用右键/三点液态玻璃菜单（置顶/隐藏/备注/删除）并修复下方空白；自动重连静默；AI 输入框复用普通聊天组件并支持模型选择与超椭圆玻璃菜单；提示详细程度四档与外观页分组整理；统一超椭圆联动圆角与毛玻璃渲染；DeepSeek 预设更新。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/940727844",
+    "installerSize": 101569126,
+    "installerSha256": "1800d2497b074f822adfdc56c7ad16174611040b80bb3066ee93339f8710749b",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/940729129",
+    "portableSize": 101129667,
+    "portableSha256": "141fc6127a20c5fe65288ac4d0ab97e9d100c016d64f7c01c24ccbcbc0c56393"
   }
 }
