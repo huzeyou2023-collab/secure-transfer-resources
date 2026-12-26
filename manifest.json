@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.3",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.3/full-ui-v7.1.0.3.zip",
-    "sha256": "2395aa3ca39a8f79fada08f7c11d424ae7aed18c39773228140e9672cee9365c",
-    "size": 4362134,
+    "version": "7.1.0.4",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.4/full-ui-v7.1.0.4.zip",
+    "sha256": "156df800f5085014a0db96d84d64e4d211fe03e9afedbf8aac108b4608f8602b",
+    "size": 4362266,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -124,17 +124,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.3/full-ui-v7.1.0.3.zip",
         "sha256": "2395aa3ca39a8f79fada08f7c11d424ae7aed18c39773228140e9672cee9365c",
         "size": 4362134
+      },
+      "7.1.0.4": {
+        "version": "7.1.0.4",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.4/full-ui-v7.1.0.4.zip",
+        "sha256": "156df800f5085014a0db96d84d64e4d211fe03e9afedbf8aac108b4608f8602b",
+        "size": 4362266
       }
     }
   },
   "latest": {
-    "version": "7.1.0.3",
-    "notes": "v7.1.0.3：修复按键圆角在20px即达高度一半变成胶囊、导致滑块后段视觉不变的问题；按键/小图标钮/紧凑钮按高度分层派生使8-48px全程有效圆角连续变化，大面板保持20px基准同心放大；修正图标钮与联系人更多钮的圆角变量覆盖优先级；四档提示、全局玻璃、独立AI完整界面标准齿轮与简易版专项修复保持。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/945995267",
-    "installerSize": 105892130,
-    "installerSha256": "0178faa69aa5ce7a76152a9b58eb9be9361bef59a8649ac89b94dfe8620c9983",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/945996655",
-    "portableSize": 105452664,
-    "portableSha256": "6e8558d9cba2e43cd35c8d0f15a78231a5eabb9167a3271b3def432190fe7b08"
+    "version": "7.1.0.4",
+    "notes": "v7.1.0.4：修复按键圆角20px即达高度一半变胶囊导致滑块后段视觉不变；按键/图标钮/紧凑钮分层派生使8-48px全程有效圆角连续变化，面板保持20px基准同心放大；修正图标钮与更多钮圆角变量优先级；修复离线横幅深色模式对比度不足（三态实测均高于4.5）；完整UI包含双端version.json校验。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/946057716",
+    "installerSize": 105893574,
+    "installerSha256": "25f4b7066b36f72ee3ccc3fc9198f76155c81758b479ea777ac4587f0bbd9a89",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/946059195",
+    "portableSize": 105454099,
+    "portableSha256": "2e3de8a667e00711a18fea82c3ca2f33178529959687c035b667b2825fdff065"
   }
 }
