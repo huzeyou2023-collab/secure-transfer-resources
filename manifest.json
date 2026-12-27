@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.4",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.4/full-ui-v7.1.0.4.zip",
-    "sha256": "156df800f5085014a0db96d84d64e4d211fe03e9afedbf8aac108b4608f8602b",
-    "size": 4362266,
+    "version": "7.1.0.5",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.5/full-ui-v7.1.0.5.zip",
+    "sha256": "c95099fc4dccb938dc5ee1fe3b5da22521d8266737b74dc4099bd5bbeffa7f37",
+    "size": 4364945,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -130,17 +130,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.4/full-ui-v7.1.0.4.zip",
         "sha256": "156df800f5085014a0db96d84d64e4d211fe03e9afedbf8aac108b4608f8602b",
         "size": 4362266
+      },
+      "7.1.0.5": {
+        "version": "7.1.0.5",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.5/full-ui-v7.1.0.5.zip",
+        "sha256": "c95099fc4dccb938dc5ee1fe3b5da22521d8266737b74dc4099bd5bbeffa7f37",
+        "size": 4364945
       }
     }
   },
   "latest": {
-    "version": "7.1.0.4",
-    "notes": "v7.1.0.4：修复按键圆角20px即达高度一半变胶囊导致滑块后段视觉不变；按键/图标钮/紧凑钮分层派生使8-48px全程有效圆角连续变化，面板保持20px基准同心放大；修正图标钮与更多钮圆角变量优先级；修复离线横幅深色模式对比度不足（三态实测均高于4.5）；完整UI包含双端version.json校验。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/946057716",
-    "installerSize": 105893574,
-    "installerSha256": "25f4b7066b36f72ee3ccc3fc9198f76155c81758b479ea777ac4587f0bbd9a89",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/946059195",
-    "portableSize": 105454099,
-    "portableSha256": "2e3de8a667e00711a18fea82c3ca2f33178529959687c035b667b2825fdff065"
+    "version": "7.1.0.5",
+    "notes": "v7.1.0.5：分段选择器改为胶囊轨道+加大椭圆玻璃选中泡并带边缘折射滤镜；开关胶囊轨道圆旋钮、输入框加号正圆玻璃钮；普通按键随圆角滑块按Windows/macOS分层跟随且跨DPI一致，分段/开关/工具圆钮/头像恒圆；macOS与Windows不透明度背景底图统一且下限锁定20%；主题色与图标同源恢复、顶部高光白条羽化淡化；独立AI窗口macOS红绿灯、Windows原生三键并随主题重建同步；好友头像经加密通道秒级同步（约0.18秒）加定时哈希静默兜底，不覆盖备注、不走明文通道。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/950617814",
+    "installerSize": 105905321,
+    "installerSha256": "296340396c6c5922a11daf85bd711c91940727a577ad862f6e70cff8d5560f5c",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/950619753",
+    "portableSize": 105465941,
+    "portableSha256": "ce07130db9f65a5781fdfb127aadc6d54c344ae27a91da0a44cad4df5612a775"
   }
 }
