@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.6",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.6/full-ui-v7.1.0.6.zip",
-    "sha256": "e4bea9697878f42ba4ab056a9395414b52da6beca36bd8952db268ae368d90d7",
-    "size": 4365679,
+    "version": "7.1.0.7",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.7/full-ui-v7.1.0.7.zip",
+    "sha256": "406d576dd520ecace44a8f831f7feaba0add6c5e1cb2316bddee8665204caea6",
+    "size": 4365704,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -142,17 +142,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.6/full-ui-v7.1.0.6.zip",
         "sha256": "e4bea9697878f42ba4ab056a9395414b52da6beca36bd8952db268ae368d90d7",
         "size": 4365679
+      },
+      "7.1.0.7": {
+        "version": "7.1.0.7",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.7/full-ui-v7.1.0.7.zip",
+        "sha256": "406d576dd520ecace44a8f831f7feaba0add6c5e1cb2316bddee8665204caea6",
+        "size": 4365704
       }
     }
   },
   "latest": {
-    "version": "7.1.0.6",
-    "notes": "v7.1.0.6：修复macOS模式开启「最大化时隐藏任务栏」后任务栏未立即隐藏、还原失效及拖动窗口边缘出现黑框且不可逆的问题；窗口状态按窗口串行管理，缩放改为无定时器指针捕获驱动，Esc可退出覆盖态；非胶囊有限圆角统一超椭圆superellipse(2.5)（胶囊与正圆保持圆形），含简易模式。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951316292",
-    "installerSize": 105909944,
-    "installerSha256": "df806b8bbeeb6cddd8762400e67c8f32866fcfdec61a8aba8ef57cda931f7829",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951317655",
-    "portableSize": 105470487,
-    "portableSha256": "546242e01985f48c1c2401139a8d264e7bec600c2ea3686cef7a4d63333a7d1f"
+    "version": "7.1.0.7",
+    "notes": "v7.1.0.7：分段轨道、分段选中泡、开关轨道、宽长胶囊按钮和胶囊标签端头由纯半圆改为柔和超椭圆曲线superellipse(1.2)（保留圆润胶囊端，不变方框）；正圆头像、加号、红绿灯与开关圆旋钮保持正圆；保留7.1.0.6窗口最大化还原修复与超椭圆收口。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951637916",
+    "installerSize": 105910018,
+    "installerSha256": "6c05bfa822560ceb70899f4ec116ac6b58d1878ad489eaa9a5b4114a2344296e",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951639010",
+    "portableSize": 105470559,
+    "portableSha256": "77df6381277274a5b24bf66c28e4c625e0dfed63b92261c9872b7bcf25f99d2e"
   }
 }
