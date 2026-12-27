@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.5",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.5/full-ui-v7.1.0.5.zip",
-    "sha256": "c95099fc4dccb938dc5ee1fe3b5da22521d8266737b74dc4099bd5bbeffa7f37",
-    "size": 4364945,
+    "version": "7.1.0.6",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.6/full-ui-v7.1.0.6.zip",
+    "sha256": "e4bea9697878f42ba4ab056a9395414b52da6beca36bd8952db268ae368d90d7",
+    "size": 4365679,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -136,17 +136,23 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.5/full-ui-v7.1.0.5.zip",
         "sha256": "c95099fc4dccb938dc5ee1fe3b5da22521d8266737b74dc4099bd5bbeffa7f37",
         "size": 4364945
+      },
+      "7.1.0.6": {
+        "version": "7.1.0.6",
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.6/full-ui-v7.1.0.6.zip",
+        "sha256": "e4bea9697878f42ba4ab056a9395414b52da6beca36bd8952db268ae368d90d7",
+        "size": 4365679
       }
     }
   },
   "latest": {
-    "version": "7.1.0.5",
-    "notes": "v7.1.0.5：分段选择器改为胶囊轨道+加大椭圆玻璃选中泡并带边缘折射滤镜；开关胶囊轨道圆旋钮、输入框加号正圆玻璃钮；普通按键随圆角滑块按Windows/macOS分层跟随且跨DPI一致，分段/开关/工具圆钮/头像恒圆；macOS与Windows不透明度背景底图统一且下限锁定20%；主题色与图标同源恢复、顶部高光白条羽化淡化；独立AI窗口macOS红绿灯、Windows原生三键并随主题重建同步；好友头像经加密通道秒级同步（约0.18秒）加定时哈希静默兜底，不覆盖备注、不走明文通道。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/950617814",
-    "installerSize": 105905321,
-    "installerSha256": "296340396c6c5922a11daf85bd711c91940727a577ad862f6e70cff8d5560f5c",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/950619753",
-    "portableSize": 105465941,
-    "portableSha256": "ce07130db9f65a5781fdfb127aadc6d54c344ae27a91da0a44cad4df5612a775"
+    "version": "7.1.0.6",
+    "notes": "v7.1.0.6：修复macOS模式开启「最大化时隐藏任务栏」后任务栏未立即隐藏、还原失效及拖动窗口边缘出现黑框且不可逆的问题；窗口状态按窗口串行管理，缩放改为无定时器指针捕获驱动，Esc可退出覆盖态；非胶囊有限圆角统一超椭圆superellipse(2.5)（胶囊与正圆保持圆形），含简易模式。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951316292",
+    "installerSize": 105909944,
+    "installerSha256": "df806b8bbeeb6cddd8762400e67c8f32866fcfdec61a8aba8ef57cda931f7829",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/951317655",
+    "portableSize": 105470487,
+    "portableSha256": "546242e01985f48c1c2401139a8d264e7bec600c2ea3686cef7a4d63333a7d1f"
   }
 }
