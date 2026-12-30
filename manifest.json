@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.8",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.8/full-ui-v7.1.0.8.zip",
-    "sha256": "8d32be1b61daf4bc1e0508eb90379c0b8d9da7cc3d61bd19a3249eb1bb0500b6",
-    "size": 4370058,
+    "version": "7.1.0.9",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.9/full-ui-v7.1.0.9.zip",
+    "sha256": "405dd82c748af610c4909168eb36407c37a4e3110fc79a2f812ef142861ab579",
+    "size": 4371516,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -154,17 +154,22 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.8/full-ui-v7.1.0.8.zip",
         "sha256": "8d32be1b61daf4bc1e0508eb90379c0b8d9da7cc3d61bd19a3249eb1bb0500b6",
         "size": 4370058
+      },
+      "7.1.0.9": {
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.9/full-ui-v7.1.0.9.zip",
+        "sha256": "405dd82c748af610c4909168eb36407c37a4e3110fc79a2f812ef142861ab579",
+        "size": 4371516
       }
     }
   },
   "latest": {
-    "version": "7.1.0.8",
-    "notes": "v7.1.0.8：窗口统一改用系统原生窗口能力，Windows与macOS皮肤在Windows上均用右上角系统原生三键与原生顶栏拖动（半屏、四分屏、顶缘最大化、Snap Layouts），原生三键随圆角轻微下移防裁切；悬浮窗外轮廓由系统超椭圆区域裁剪，开启隐藏任务栏后原生全屏覆盖并修复置顶与还原；同时修复品牌图标主题色统一、设置灰线、独立AI窗口圆角与发送键/气泡颜色、分段液态滑动拖拽、好友两段点击等界面问题。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/958937258",
-    "installerSize": 105931380,
-    "installerSha256": "779e4b15695940802fa9ac02c18a98c2e7b31a17162170d2c1f0bb03cb1512b7",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/958937268",
-    "portableSize": 105491981,
-    "portableSha256": "204a6c6d1ed2152dae7500856715905d860e0a739558c2f4c03b828931a5f614"
+    "version": "7.1.0.9",
+    "notes": "v7.1.0.9：以 v7.1.0.7 界面行为为基准修复 v7.1.0.8 回归——Windows 皮肤用系统原生三键与原生顶栏吸附（三键随圆角内移防裁切），macOS 皮肤恢复自绘红黄绿三灯与超椭圆外框、顶栏拖动可调系统原生吸附；分段控件点击/拖拽与切页重播修复、运行偏好两个开关恢复玻璃轨道与主题色、设置面板与弹窗四角白圈消除并随圆角联动、齿轮顺时针 60°、在线标签悬停不再放大；简易模式独立 AI 窗口改用简易界面与原生窗口三键并随深浅主题联动，同时修复简易首点 AI 主页卡片与深色按钮底色。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/971331237",
+    "installerSize": 105935262,
+    "installerSha256": "9bab9e598359ff2bf6784ddc5d77aa1a1e61f92e510da96c7f2220277e44d1f9",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/971331235",
+    "portableSize": 105495847,
+    "portableSha256": "049839f5aa32d55e3f341474ddd9827cc1ffe24c381c6ae65fdca3f38bd10cac"
   }
 }
