@@ -1,7 +1,7 @@
 {
   "fullUi": {
     "version": "7.1.0.10",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.10/full-ui-v7.1.0.10.zip",
+    "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/972032889",
     "sha256": "65ba119259d188b601e25e9eaf612436dd7f6e36ef1ae411ba8fb59eecdabd94",
     "size": 4375889,
     "versions": {
@@ -161,7 +161,7 @@
         "size": 4371516
       },
       "7.1.0.10": {
-        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.10/full-ui-v7.1.0.10.zip",
+        "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/972032889",
         "sha256": "65ba119259d188b601e25e9eaf612436dd7f6e36ef1ae411ba8fb59eecdabd94",
         "size": 4375889
       }
