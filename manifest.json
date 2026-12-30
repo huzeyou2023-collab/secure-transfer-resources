@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.9",
-    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.9/full-ui-v7.1.0.9.zip",
-    "sha256": "405dd82c748af610c4909168eb36407c37a4e3110fc79a2f812ef142861ab579",
-    "size": 4371516,
+    "version": "7.1.0.10",
+    "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.10/full-ui-v7.1.0.10.zip",
+    "sha256": "65ba119259d188b601e25e9eaf612436dd7f6e36ef1ae411ba8fb59eecdabd94",
+    "size": 4375889,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -159,17 +159,22 @@
         "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.9/full-ui-v7.1.0.9.zip",
         "sha256": "405dd82c748af610c4909168eb36407c37a4e3110fc79a2f812ef142861ab579",
         "size": 4371516
+      },
+      "7.1.0.10": {
+        "url": "https://github.com/huzeyou2023-collab/secure-transfer-resources/releases/download/full-ui-v7.1.0.10/full-ui-v7.1.0.10.zip",
+        "sha256": "65ba119259d188b601e25e9eaf612436dd7f6e36ef1ae411ba8fb59eecdabd94",
+        "size": 4375889
       }
     }
   },
   "latest": {
-    "version": "7.1.0.9",
-    "notes": "v7.1.0.9：以 v7.1.0.7 界面行为为基准修复 v7.1.0.8 回归——Windows 皮肤用系统原生三键与原生顶栏吸附（三键随圆角内移防裁切），macOS 皮肤恢复自绘红黄绿三灯与超椭圆外框、顶栏拖动可调系统原生吸附；分段控件点击/拖拽与切页重播修复、运行偏好两个开关恢复玻璃轨道与主题色、设置面板与弹窗四角白圈消除并随圆角联动、齿轮顺时针 60°、在线标签悬停不再放大；简易模式独立 AI 窗口改用简易界面与原生窗口三键并随深浅主题联动，同时修复简易首点 AI 主页卡片与深色按钮底色。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/971331237",
-    "installerSize": 105935262,
-    "installerSha256": "9bab9e598359ff2bf6784ddc5d77aa1a1e61f92e510da96c7f2220277e44d1f9",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/971331235",
-    "portableSize": 105495847,
-    "portableSha256": "049839f5aa32d55e3f341474ddd9827cc1ffe24c381c6ae65fdca3f38bd10cac"
+    "version": "7.1.0.10",
+    "notes": "v7.1.0.10：玻璃下拉与玻璃开关补齐（简易版保留原生控件）、窗口四角超椭圆裁剪修复并随圆角设置联动、分段滑块轨道内夹取与橡皮筋回弹、加密页改「豪密」四档与参数面板、AI 副标题精简为「在线」、内置/独立 AI 头部齿轮与三点互换并居中、置顶图钉已置顶填主题色、三点菜单外点关闭与清空对话二次确认、跨窗口同步显示 AI 开关状态。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/972027453",
+    "installerSize": 105950743,
+    "installerSha256": "1e878f7eae048958eea57ddf35d7dd3dee69f86608534e20beb1594a5951e595",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/972027449",
+    "portableSize": 105511331,
+    "portableSha256": "7efb99c3a9b9b85d948d721eb344ba460637dde469c01e73effc20639676d49f"
   }
 }
