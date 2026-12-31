@@ -1,9 +1,9 @@
 {
   "fullUi": {
-    "version": "7.1.0.11",
-    "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/978126116",
-    "sha256": "1fa6d3e57ea2e85ad3f236f743ea5aa551c2b66d14515a766b4d6483ed8847fa",
-    "size": 4385094,
+    "version": "7.1.0.12",
+    "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/978624110",
+    "sha256": "285b07ad2183566ebe305a3a43094503c88ee6529aebdd16eec69b6268d20af1",
+    "size": 4387212,
     "versions": {
       "6.2.0.0": {
         "version": "6.2.0.0",
@@ -169,18 +169,23 @@
         "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/978126116",
         "sha256": "1fa6d3e57ea2e85ad3f236f743ea5aa551c2b66d14515a766b4d6483ed8847fa",
         "size": 4385094
+      },
+      "7.1.0.12": {
+        "url": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer-resources/releases/assets/978624110",
+        "sha256": "285b07ad2183566ebe305a3a43094503c88ee6529aebdd16eec69b6268d20af1",
+        "size": 4387212
       }
     }
   },
   "latest": {
-    "version": "7.1.0.11",
-    "notes": "v7.1.0.11：预览顶部「安全传输」标题与主窗口标题同色，窗口圆角滑块拖动时预览圆角实时跟随，预览外框与按钮统一为圆角矩形；置顶分隔、服务商预设、添加好友加密强度等 GlassSelect 下拉菜单与选项参数和聊天框加号菜单、DeepSeek V4 Pro 模型下拉逐项一致；备注、ID、密钥等输入框聚焦统一主题色光圈；Mac 玻璃开关按压时旋钮膨胀为超椭圆胶囊并启用透镜折射，拖动跟随、松手收回轨道内；Mac 分段滑块清理杂色并保持单层胶囊不出轨；Windows 使用经典平面开关与经典分段控件，按钮圆角统一 11px；已添加好友的三点菜单打开后即使鼠标移走仍保留按钮与底色，关闭后鼠标在按钮附近保留、移离隐藏；未添加设备在完整版与简易版均隐藏三点、删除键并禁用右键好友菜单；Windows 顶栏左侧三键、居中「安全传输」标题、图钉朝右下、左侧齿轮逆时针且内孔居中；macOS 顶栏标题同色、在线状态移至昵称旁、复制网络信息改为小图标；深色按钮收敛突兀白内高光，窗口四角圆角区域无白弧；AI 模型芯片液态玻璃化并自动清洗历史脏数据中的 [object Object] 模型名；修改软件与删除好友倒计时弹窗卡片、取消键液态玻璃化，危险键从开始即红底白字、无紫框、无白色高亮条；去除液态玻璃、背景模糊、蓝框与蓝高光，按钮采用 8px 圆角平面样式、主键纯蓝 #0078d7；全部输入框（含好友备注）聚焦统一 2px 纯蓝 #0078d7 边框且无光晕；头像移至昵称输入框左侧点击直接更换，裁剪弹窗去玻璃；清理缓存合并清理已下载完整界面资源包；程序维护标题下直接放「检查并修复程序代码」按钮，「其他」单列标题下挂「恢复默认设置」，更新渠道开发版/正式版选择保留；去除简易模式红字提示。",
-    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/978119822",
-    "installerSize": 105978218,
-    "installerSha256": "84ae29b2dc89b61a92c0583367dda27b534331aca86bbebae68abb5f6b3a8116",
-    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/978119857",
-    "portableSize": 105538798,
-    "portableSha256": "7c76299390c0bc86784c020e3468c390c331daaf6225f74ecb84ca20a1a0371e"
+    "version": "7.1.0.12",
+    "notes": "v7.1.0.12：窗口外轮廓四角改用原生 Rgn 超椭圆裁剪，浅色与深色、Windows 与 macOS 皮肤均无白底亮弧，关闭键红底贴合外轮廓且支持随圆角设置变化，保留原生拖动与双击最大化；14 个预设主题色更新为柔和配色，基准色对齐应用图标蓝 #3b5dfe，原 #6155f5 预设自动迁移；好友聊天与 AI 助手发送键颜色、禁用态统一且悬停不变色；Mac 分段滑块恢复白玻璃材质，Mac 开关修正实时变色与超椭圆形状，Windows 分段改为无紫框点击切换；下拉菜单收窄对齐 DeepSeek 参照，更新渠道默认正式版，单击好友或 AI 直接进聊天并统一无字返回图标键，三点按钮去框，好友申请与加好友显示对方昵称头像，IP 行悬停底色覆盖整串。",
+    "installer": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/978619242",
+    "installerSize": 105991331,
+    "installerSha256": "1537f68534308168e2e91235b1609c3ab1f16cdff981f5be1e905af84e9f0de1",
+    "portable": "https://api.github.com/repos/huzeyou2023-collab/secure-transfer/releases/assets/978619237",
+    "portableSize": 105551910,
+    "portableSha256": "0c9b312bc90e8c877a8a2b3d667ed30e03e20846f10e8ade8205a957f128dbb9"
   },
   "stable": {
     "version": "7.1.0.10",
